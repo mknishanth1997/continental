@@ -126,13 +126,6 @@ export default function ContactInfoSection() {
               >
                 +91 72999 72518
               </a>
-
-              <a
-                href="tel:+919444965199"
-                className="text-lg font-semibold text-slate-900 hover:text-green-600 transition-colors block mt-1"
-              >
-                +91 94449 65199
-              </a>
             </div>
           </div>
 
